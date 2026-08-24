@@ -1,0 +1,22 @@
+# 数据库及数据文件
+data/server-data.json
+data/*.json
+# 数据备份
+data/backups/
+# 临时修复脚本
+_fix_*.js
+_fix_*.ps1
+# 临时截图
+_screenshot.png
+# 备份压缩包
+*.zip
+# 日志
+*.log
+watchdog.log
+# 依赖
+node_modules/
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
